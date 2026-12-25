@@ -1,0 +1,81 @@
+.content-row-wrap{position:relative}
+.handoff-inline{position:absolute;right:12px;bottom:-4px;border:1px solid #dbe9df;background:#f0f7f2;color:#568269;padding:4px 7px;border-radius:4px;font-size:7px;z-index:2}
+.content-row-wrap:has(.handoff-inline) .content-row{padding-bottom:17px}
+.portal-mode .sidebar,.portal-mode .topbar,.portal-mode .mobile-tabs{display:none}
+.portal-mode .main-area{margin-left:0}
+.portal-mode .page-content{max-width:920px;padding-top:24px}
+@media(max-width:760px){.portal-mode .page-content{padding:13px 10px 24px}}
+.metric-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.status-published,.status-completed{color:#4f8066;background:#e9f4ed}
+.status-external-approval-recorded{color:#6d648f;background:#f0edfa}
+.event-published,.event-completed{background:#e9f4ed;color:#57816b}
+.event-external-approval-recorded{background:#f0edfa;color:#6d648f}
+.external-record-summary{display:grid;gap:4px;margin-top:10px;padding:9px;background:#f7f6fc;border:1px solid #eceaf6;border-radius:5px;color:#747188;font-size:8px;overflow-wrap:anywhere}
+.external-record-summary b{font-size:9px;color:#5e5a7e}
+.external-record-summary span{line-height:1.4}
+.external-row-note{display:block;color:#76718f;font-size:7px;line-height:1.35;overflow-wrap:anywhere}
+.studio-page-heading{position:sticky;top:58px;z-index:8;background:#f7f8fc;padding:11px 0 14px;margin-top:-34px;margin-bottom:8px;border-bottom:1px solid #e6e8f0}
+.dialog-scrim{position:fixed;inset:0;z-index:50;background:#20243b80;display:grid;place-items:center;padding:14px}
+.external-dialog{width:min(460px,100%);max-height:92vh;overflow:auto;background:#fff;border:1px solid #e6e8f0;border-radius:9px;padding:19px;box-shadow:0 22px 70px #16182b35}
+.external-dialog-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.external-dialog-head h2{font-size:17px;letter-spacing:-.35px;margin:5px 0 0}
+.dialog-close{border:0;background:transparent;color:#777e91;font-size:22px;line-height:1}
+.external-dialog-note{font-size:10px;line-height:1.5;color:#737b8f;background:#f6f6fb;padding:9px;border-radius:5px}
+.external-dialog label{display:block;margin:13px 0 5px;font-size:9px;font-weight:650;color:#43495e}
+.external-dialog label span{font-size:8px;color:#949bad;font-weight:400;margin-left:4px}
+.external-dialog input,.external-dialog select,.external-dialog textarea{width:100%;border:1px solid #e1e4ed;border-radius:5px;padding:9px;background:white;color:#30354a;font-size:10px;min-height:38px}
+.external-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.external-version-note{font-size:8px;color:#8a91a3;margin-top:9px}
+.external-dialog-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}
+@media(max-width:760px){
+  .metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .studio-page-heading{top:52px;margin-top:-22px;padding:9px 0 11px;margin-bottom:6px}
+  .studio-page-heading .heading-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;overflow:visible}
+  .studio-page-heading .heading-actions .button{white-space:normal;min-width:0}
+  .main-area{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+  .approval-grid,.approval-card,.approval-card-body{min-width:0}
+  .page-content{width:100%;min-width:0}
+  .mobile-menu,.icon-button{min-width:40px;min-height:40px}
+  .nav-item,.client-nav{height:44px;min-height:44px}
+  .button{min-height:44px}
+  .approval-card-top{align-items:flex-start;flex-direction:column;gap:8px}
+  .approval-card-top>span:first-child{overflow-wrap:anywhere;line-height:1.4}
+  .approval-card-top .status{max-width:100%;white-space:normal;line-height:1.3}
+  .approval-meta{flex-wrap:wrap;line-height:1.5;row-gap:6px;font-size:9px}
+  .approval-card h3{font-size:14px}
+  .approval-card-top>span:first-child{font-size:10px}
+  .approval-card-top .status{font-size:9px}
+  .content-row>.status{max-width:88px;white-space:normal;line-height:1.25;flex-shrink:1}
+  .approval-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:7px}
+  .approval-actions .button{width:100%;min-height:44px;font-size:10px;white-space:normal}
+  .portal-link{width:100%;min-height:42px;text-align:left;margin:6px 0 0;padding:8px 0}
+  .approval-art{height:165px}
+  .approval-tabs{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}
+  .approval-tabs button{min-height:42px}
+  .calendar-period button{min-width:40px;min-height:40px}
+  .view-switch button{min-height:40px}
+  .calendar-event{min-height:40px}
+  .calendar-add{min-height:40px;min-width:40px}
+  .field-label{font-size:9px}
+  .editor-title,.editor-body textarea,.editor-body select,.comment-compose input,.portal-comment-input textarea{font-size:16px;min-height:44px}
+  .comment-compose{flex-wrap:wrap}
+  .comment-compose input{min-width:0}
+  .portal-comment-input textarea{min-height:90px}
+  .portal-top{flex-wrap:wrap;gap:8px}
+  .portal-brand{flex-wrap:wrap}
+  .portal-brand>span:last-child{margin-left:30px}
+  .portal-actions{display:grid;grid-template-columns:minmax(0,1fr);bottom:0;gap:7px;padding:10px 12px;}
+  .portal-actions .button{min-height:46px;white-space:normal}
+  .external-dialog{padding:15px}
+  .external-dialog input,.external-dialog select,.external-dialog textarea{font-size:16px;min-height:44px}
+  .external-dialog-actions{display:grid;grid-template-columns:1fr 1fr}
+  .external-dialog-actions .button{min-height:44px;white-space:normal}
+}
+@media(max-width:360px){
+  .metric-card{min-width:0}
+  .metric-label{max-width:calc(100% - 22px);line-height:1.3}
+  .approval-card-body{padding:10px}
+  .approval-meta{column-gap:5px}
+  .approval-meta>span{overflow-wrap:anywhere}
+  .external-fields{grid-template-columns:1fr}
+}

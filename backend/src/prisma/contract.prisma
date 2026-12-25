@@ -1,0 +1,35 @@
+// use prisma-8
+
+capabilities {
+  +postgres15
+  +postgresDriver
+}
+
+model Organization {
+  id        Uuid               @id @onCreate(uuid())
+  name      String
+  createdAt DateTime           @default(now()) @onCreate(now())
+  updatedAt temporal.UpdatedAt
+}
+
+model User {
+  id           Uuid          @id @onCreate(uuid())
+  email        String        @unique
+  passwordHash String
+  createdAt    DateTime      @default(now()) @onCreate(now())
+  updatedAt    temporal.UpdatedAt
+  sessions     AuthSession[]
+}
+
+model AuthSession {
+  id        Uuid      @id @onCreate(uuid())
+  userId    Uuid
+  tokenHash String    @unique
+  createdAt DateTime  @default(now()) @onCreate(now())
+  expiresAt DateTime
+  revokedAt DateTime?
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([expiresAt])
+}
